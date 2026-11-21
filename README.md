@@ -2,6 +2,8 @@
 
 # pqrns
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/pqrns&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/pqrns&ref=main&action=edit)
+
 > **PQ-RNS**: hybrid post-quantum profile for the
 > [Reticulum Network Stack](https://github.com/markqvist/Reticulum).
 > Paper: [luxfi/papers/pq-rns](https://github.com/luxfi/papers/tree/main/pq-rns).
