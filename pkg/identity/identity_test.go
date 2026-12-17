@@ -7,9 +7,9 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/luxfi/zwing"
+	"lux.network/zwing"
 
-	"github.com/luxfi/pqrns/pkg/identity"
+	"lux.network/pqrns/pkg/identity"
 )
 
 func TestSignAndVerifyHybrid(t *testing.T) {

@@ -12,9 +12,9 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/luxfi/zwing"
+	"lux.network/zwing"
 
-	"github.com/luxfi/pqrns/pkg/identity"
+	"lux.network/pqrns/pkg/identity"
 )
 
 func main() {

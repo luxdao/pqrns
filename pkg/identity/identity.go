@@ -14,7 +14,7 @@ import (
 	"crypto/ecdh"
 	"crypto/sha256"
 
-	"github.com/luxfi/zwing"
+	"lux.network/zwing"
 )
 
 // Sizes (bytes). On-wire identity layout for PQ-RNS:

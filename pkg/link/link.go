@@ -22,7 +22,7 @@
 package link
 
 import (
-	"github.com/luxfi/pqrns/pkg/identity"
+	"lux.network/pqrns/pkg/identity"
 )
 
 // Constants from the wire format.

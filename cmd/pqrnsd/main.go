@@ -19,7 +19,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/luxfi/pqrns/pkg/identity"
+	"lux.network/pqrns/pkg/identity"
 )
 
 func main() {
